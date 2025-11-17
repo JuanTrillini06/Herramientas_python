@@ -1,0 +1,325 @@
+Bastidor acoplado 9,6m 4 ejes 03.S.BS.00018	Viga derecha acoplado 9,6m 4 ejes 03.S.VI.00030	Planchuela superior acoplado 9,6m 4 ejes 00.C.VI.00293
+		Tramo 1 viga derecha acoplado 9,6m 4 ejes 00.C.VI.00290
+		Tramo 2 viga derecha acoplado 9,6m 4 ejes 00.C.VI.00291
+		Planchuela inferior acoplado 9,6m 4 ejes 00.C.VI.00292
+	Viga izquierda acoplado 9,6m 4 ejes 03.S.VI.00029	Planchuela superior acoplado 9,6m 4 ejes 00.C.VI.00293
+		Tramo 1 viga izquierda acoplado 9,6 4 ejes 00.C.VI.00288
+		Tramo 2 viga izquierda acoplado 9,6m 4 ejes 00.C.VI.00289
+		Planchuela inferior acoplado 9,6m 4 ejes 00.C.VI.00292
+	Tapa de viga H222 00.C.VI.00014	-
+	Tapa trasera de viga - acoplados  00.C.VI.00027	-
+	Tapa frente de viga - acoplados  00.C.VI.00028	-
+	Escuadra de travesaño der H367 00.C.TR.00010	-
+	Escuadra de travesaño izq H367 00.C.TR.00011	-
+	Travesaño manotas s1000 espigado 00.C.TR.00105	-
+	Travesaño aro giratorio 00.C.TR.00015	-
+	Telera 2490 00.C.TE.00012	-
+	Telera central L865 00.C.TE.00002	-
+	Telera lateral L805 00.C.TE.00013	-
+	Faldon delantero L2500 00.C.FA.00029	-
+	Faldon trasero H180 L2500 S1000 2024 00.C.FA.00048	-
+	Faldon lateral L3000 e3.5 00.C.FA.00064	-
+	Faldon lateral L590 00.C.FA.00191	-
+	Tapa faldon trasero der 00.C.FA.00114	-
+	Tapa faldon trasero izq 00.C.FA.00115	-
+	Refuerzo de piso H30 L3000 00.C.RF.00031	-
+	Refuerzo de piso 00.C.RF.00129	-
+	Porta patente semi - izquierda 00.C.SP.00047	-
+	Porta patente semi - derecha 00.C.SP.00362	-
+	Soporte taco de goma	Soporte taco de goma 00.C.SP.00228
+		Tuerca 3/8
+	Refuerzo travesaño aro giratorio 00.C.TR.00163	-
+Paragolpe 2018 Rev04 - Semi S1000 00.C.PA.40000	Tapa bajada paragolpe 2018 00.C.PA.40002	-
+	Bajada paragolpe 2018 Rev04 00.C.PA.40001	-
+	Plegado tubo paragolpe 2018 00.C.PA.40003	-
+	Resorte extensión N 02.T.PA.10006	-
+	Tapa tubo paragolpe 2018 00.C.PA.10007	-
+	Perno traba resorte 02.T.PA.10008	-
+	Refuerzo tubo paragolpe 2018 00.C.PA.40004	-
+	Arandela paragolpe 2018 00.C.PA.40005	-
+	Plegado trasero 00.C.PA.40006	-
+	Refuerzo de bajada 00.C.PA.40007	-
+	BULON 7/8 X 187 MM PARAGOLPES CON LOGO	-
+	Tuerca 7/8"	-
+	PERNO SUPERIOR GANCHO 2 00.C.PA.40011	-
+	PERNO TRABA DE GANCHO 00.C.PA.40013	-
+	BASE SOPORTE PERNO 00.C.PA.40012	-
+	GANCHO PARAGOLPE CON OJAL 00.C.PA.40010	-
+	MANIJA INFERIOR PARAGOLPE NUEVO 00.C.PA.40014	-
+	Arandela paragolpe 2018 00.C.PA.40005	-
+Porta auxilio doble semi 00.C.SP.50000	Omega porta auxilio doble 00.C.SP.50001	-
+	Soporte porta auxilio doble 1 00.C.SP.50002	-
+	Bajada porta auxilio doble 1 00.C.SP.50004	-
+	Bajada porta auxilio doble 1 00.C.SP.50005	-
+	Travesaño bajada porta auxilio doble 00.C.SP.50006	-
+	Escuadra refuerzo porta auxilio doble 00.C.SP.50007	-
+	Placa 3/16 - 100x100 00.C.SP.50008	-
+	Refuerzo lanza y portaauxilio 00.C.RF.00044	-
+	Tensor porta auxilio doble 00.C.SP.50009	-
+		Tuerca autofrenante SAE 5/8"
+	Travesaño medio porta auxilio doble 00.C.SP.50012	-
+	Soporte Porta Auxilio y Rosca 00.O.SP.01000	PLACA VARILLA SUJEC AUXILIO 00.C.SP.50015
+		Varilla roscada 3/4" porta-auxilio 00.O.SP.00001
+		Tuerca c/manija rosca porta auxilio 00.O.SP.02000
+		MANIJA p TUERCA Y VARILLA SUJ RUEDA AUXILIO 00.C.SP.50017
+		U traba porta auxilio 00.C.SP.50016
+	Bulon 1/2" 1 1/2" (COD 110)	-
+	Tuerca autofrenante 1/2" ROSCA 12	-
+	Bulon USS 5/8 x 1 1/2 G.5 dorado (COD 1131)	-
+Telera partida central alma viga L865 S1000 00.C.TE.00044	-	-
+Guardabarros 2 ejes D2600 03.S.GB.00012	Soporte guardabarro 00.C.SP.00044	-
+	Placa soporte guardabarro abulonado 00.C.SP.00180	-
+	Soporte L guardabarros 790 00.C.SP.00166	-
+Escuadra exterior H392 00.C.RF.00127	-	-
+Subconjunto cajon grande L1000 03.S.CJ.00002	CAJON DE HERRAMIENTAS 1000	-
+	Soporte cajon de herramientas semi 00.C.SP.00018	-
+	Soporte cajon de herramientas semi 00.C.SP.00017	-
+	Escuadra refuerzo cajon de herramientas bi-vuelco jumbera 00.C.RF.00215	-
+Piso 1/8 liso - 2440x1480 00.C.ES.00029	-	-
+Piso 1/8 liso - 2440x650 00.C.ES.00030	-	-
+Bajada defensa lateral de chapa L832 03.S.PL.00039	Anclaje fijo proteccion lateral acoplado  00.C.PL.00001	-
+	Anclaje articulado proteccion lateral 00.C.PL.00002	-
+	Perno traba bajada defensa lateral	-
+	Cadena perno traba bajada defensa lateral	-
+	Arandela plana 1/2" zincada	-
+Larguero de chapa L2540 puntera de plastico y chapa 03.S.PL.00040	Terminacion larguero protec laterla 1 00.C.PL.00008	-
+	Larguero proteccion lateral L2450 00.C.PL.02450	-
+Larguero de chapa L900 puntera de plastico y chapa 03.S.PL.00041	Terminacion larguero protec laterla 1 00.C.PL.00008	-
+	Larguero proteccion lateral L900 00.C.PL.00900	-
+Soporte tanque RG espigado Derecho 00.C.SP.00361	-	-
+Soporte tanque RG espigado 00.C.SP.00240	-	-
+Soporte tanque RG espigado izquierdo - largo 00.C.SP.00372	-	-
+Soporte tanque RG espigado derecho - largo 00.C.SP.00373	-	-
+Soporte conectores mangueras de aire-Acoplado STD 00.C.SP.00175	-	-
+Soporte kit ABS-EBS Fusionado 00.C.SP.00073	-	-
+Angulo sujecion valvula levanta eje 00.C.SP.00212	-	-
+Soporte T neumatica bogui 4 ejes 00.C.SP.00374	-	-
+Arandela soporte T neumatica boguie 4 ejes 00.C.SP.00378	-	-
+Soporte TrCM acoplado viga agujereada 00.C.SP.00280	-	-
+Boguie armado 00.C.BO.11300	Viga tren delantero 2 ejes 00.C.BO.15000	Alma larguero tren delantero 2 ejes 00.C.BO.13001
+		Ala superior larguero tren delantero 2 ejes 00.C.BO.13003
+		Ala larguero tren delantero 2 ejes 00.C.BO.13002
+	Travesaño tren delantero 2 ejes 00.C.BO.11301	-
+	Travesaño manotas tren delantero 2 ejes 00.C.BO.11002	-
+	Escuadra de boguie con agujero 00.C.BO.13005	-
+	Travesaño trasero tren delnatero 2 ejes 00.C.BO.13007	-
+	Travesaño delantero tren delnatero 2 ejes 00.C.BO.13006	-
+	Refuerzo manotas tren delantero 2 ejes 00.C.BO.11010	-
+	Refuerzo manotas tras tren delantero 2 ejes 00.C.BO.11310	-
+	Refuerzo manotas tras tren delantero 2 ejes 00.C.BO.00020	-
+	Conjunto oreja de lanza 00.C.SP.12000	Oreja de lanza de acoplado 00.C.BO.12000
+		Arandela oreja de lanza 00.C.SP.00030
+		Perno anclaje resorte lanza 00.P.SP.00004
+	Soporte caño guardabarro boguie 3 ejes 00.C.SP.00278	-
+	Fijacion caño guardabarro boguie 3 ejes 00.C.SP.00279	-
+	Tapa trasera boguie 3 ejes 00.C.SP.00277	-
+	Caño guardabarro boguie 970 00.C.SP.02394	-
+	Refuerzo viga tren delantero 2 ejes 00.C.BO.00011	-
+	Tapa refuerzo tren delantero 2 ejes 00.C.BO.00013	-
+	Refuerzo manota central tren delnatero 2 ejes 00.C.BO.00012	-
+	Refuerzo int oreja tren delantero 00.C.BO.00014	-
+	Refuerzo ext oreja tren delantero 00.C.BO.00015	-
+	Escuadra de manota vertical de boguie 00.C.BO.13011	-
+	Escuadra interior boguie 2 ejes 00.C.BO.13012	-
+	Escuadra interior boguie 2 ejes 00.C.BO.00019	-
+	Conjunto de lanza 00.C.BO.14000	Larguero lanza acop 4 ejes L1800 00.C.BO.14007
+		Refuerzo inferior lanza L815 00.C.BO.14004
+		Refuerzo de lanza largo L632 00.C.BO.14002
+		Travesaño superior piso L355 00.C.BO.14005
+		Refuerzo de lanza corto L200 00.C.BO.14001
+		Caño escalera 00.C.BO.14017
+		Estribo lanza acop 4 ejes 00.C.BO.14009
+		Refuerzo lanza y portauxilio 00.C.RF.00044
+		Refuerzo piso de lanza L650 00.C.BO.14006
+		Refuerzo interno lanza acop 4 ejes 00.C.BO.14011
+		Puntera de lanza 02.A.BO.00002
+		Hierro pasa manguera L260 00.C.BO.14015
+		Hierro ata cadenas L223 00.C.BO.14014
+		Hierro ata cadenas L153 00.C.BO.14013
+		U soporte pie lanza 00.C.SP.00375
+		Caño pie lanza 00.O.BO.00001
+		Caño interior pie lanza 00.O.BO.00002
+		Caño traba pie lanza 00.O.BO.00004
+		Aopoyo pata 00.C.BO.14008
+		Hierro traba pie lanza 00.O.BO.00003
+		Mariposa 00.C.BO.14010
+		Pipa de lanza (MPAR0066)
+		Ojal de lanza Nº3
+		Buje de goma D77 02.B.BO.00004
+		Piso lanza 4 Ejes (Rev01) 00.C.BO.14012
+		Resorte lanza 9x50x320
+		Bulon 5/16 X  2 1/2
+		TUERCA 5/16 UNC AUTOFRENANTE
+		Tuerca SAE 5/8"
+		Arandela plana 1/2" zincada (80 x kg)
+		Arandela grower 1/2" zinc
+		VARILLA ROSCADA 5/8
+		HERRERO CUADRADO 9.5 (3/8)
+		RESORTE A-38 (PARA PATA DE LANZA)
+	Soporte guardabarro 00.C.SP.00044	-
+	Placa soporte guardabarro abulonado 00.C.SP.00180	-
+Subconjunto frente H1600 03.Z.FE.00013	Parante delantero H1780 00.C.BA.00100	-	-
+	Tapa parante delantero H1560 00.C.BA.00157	-	-
+	Cumbrera acoplado L110 00.C.CU.00024	-	-
+	Terminacion de cumbrera semi 00.C.CU.00013	-	-
+	Cumbrera delantera L2500 semi 00.C.CU.00012	-	-
+	Chapa frente superior H540 L2480 00.C.PU.00030	-	-
+	Chapa frente inferior H1073 L2480 00.C.PU.00029	-	-
+	Angulo cierre parante inferior delantero 00.O.PU.00002	-	-
+	Refuerzo frente L1780 00.C.BA.00158	-	-
+	Espaciador entre chapa y frente y parante L1530 00.E.PU.00134	-	-
+	Ata lona. Puerta frente L2460 00.P.PU.00787	-	-
+	Porta arco tubo L70 00.O.OT.00004	-	-
+	Placa refuerzo L25 00.C.RF.00876	-	-
+	Tuerca 5/8 UNC DORADA	-	-
+Puerta libro cerealera trasera H1600 Acoplado 03.Z.PT.00014	Parante trasero recto H1780 00.C.BA.00084	-	-
+		Tuerca 5/8 UNC DORADA	-
+	Tapa parante trasero H1560 00.C.BA.00051	-	-
+	Cumbrera acoplado L53 00.C.CU.00050	-	-
+	Cumbrera trasera acoplado L2490 00.C.CU.00021	-	-
+	Cumbrera acoplado L195 00.C.CU.00026	-	-
+		Tuerca 1/2	-
+	Angulo cierre inferior parante traero 00.O.PU.00003	-	-
+	Refuerzo parante trasero 00.C.RF.00084	-	-
+	Placa fijacion parante trasero a faldon 00.C.BA.00215	-	-
+	Conjunto cierre puerta libro/ libro cerealera 03.Z.AX.00044	Cierre puerta libro / libro cerealera 00.C.RF.00474	-
+		Refuerzo interno cierre trasero puerta acoplado L50 00.C.PU.00575	-
+	Union de cumbrera trasera 00.C.CU.00044	-	-
+	Union de cumbrera trasera 00.C.CU.00044	-	-
+	Porta arco tubo L70 00.O.OT.00004	-	-
+	Traba de puerta trasera acoplado 00.C.PU.00179	-	-
+	Placa refuerzo L25 00.C.RF.00876	-	-
+	Puerta libro cerealera Izq H1600 03.Z.PU.00016	Perfil lateral puerta cerealera 50x50 H1600 00.E.PU.27002	-
+		Perfil superior puerta cerealera 50x50 H1185 00.E.PU.27003	-
+		Refuerzo puerta cerealera superior 30x50 L974 00.E.PU.27001	-
+		Chapa puerta cerealera L1135 H980 00.C.PU.27001	-
+		Perfil cierre L1555 00.C.PU.27002	-
+		Tapa refuerzo puerta cerealera interior L1120 00.C.PU.00246	-
+		Perfil inferior puerta 00.C.PU.00245	-
+		Puerta cerealera Izq H500 L1126 03.Z.PU.00014	Perfil superior puerta cerealera inferior 30x50 L1120 00.E.PU.26002
+			Refuerzo puerta cerealera inferior 30x50 L432 00.E.PU.26001
+			Chapa puerta cerealera estandar 00.C.PU.26001
+			Angulo puerta cerealera estandar 00.C.PU.26002
+			Refuerzo puerta cerealera L1172 00.O.RF.00038
+			Perfil inferior puerta cerealera estandar grande L1185 00.C.PU.26004
+			Perfil inferior puerta 00.C.PU.00245
+			Porta candado 02.C.PU.00001
+			BISAGRA 3/4 X 70 (CAJON DE HERRAMIENTAS)
+			Refuerzo bisagra puerta cerealeraa L40 00.C.PU.00123
+			Chapa refuerzo traba cerealera superior 00.C.PU.00124
+			Perfil inferior puerta cerealera estandar chico L1185 00.C.PU.26003
+			Soporte ata lona L1160 00.P.PU.00044
+			Tapa refuerzo puerta cerealera interior L1120 00.C.PU.00246
+		Manija inferior puerta 00.O.PU.01000	Manija inferior puerta A (Cartela) 00.C.PU.00023
+			Manija inferior puerta B 00.P.PU.00002
+			Manija inferior puerta C 00.C.PU.00024
+		Conjunto traba inferior cerealera 00.O.PU.20000	Redondo 3/4" L1090 00.P.PU.00047
+			Buje barra inferior
+		Porta candado izquierdo	-
+		Bisagra combinada puerta libro derecha	BISAGRA HEMBRA ALA L:100mm IZQUIERDA
+			BISAGRA MACHO ALA L:50mm IZQUIERDA
+		Hierro manija traba todo puerta 1,6m 00.O.PU.54000	Redondo 5/8" L1623 00.P.PU.00068
+			Cilindro concentrico manija puerta libro
+			LEVA CIERRE PICO DE PATO (4xunid)
+			Manija inferior puerta libro
+		Planchuela cierre puerta trasera H1600. L 1500 00.C.RF.00875	-
+		Arandela plana 3/4"	-
+	Puerta libro cerealera Der H1600 03.Z.PU.00017	Perfil lateral puerta cerealera 50x50 H1600 00.E.PU.27002	-
+		Perfil superior puerta cerealera 50x50 H1185 00.E.PU.27003	-
+		Refuerzo puerta cerealera superior 30x50 L974 00.E.PU.27001	-
+		Chapa puerta cerealera L1135 H980 00.C.PU.27001	-
+		Perfil cierre L1555 00.C.PU.27002	-
+		Tapa refuerzo puerta cerealera interior L1120 00.C.PU.00246	-
+		Perfil inferior puerta 00.C.PU.00245	-
+		Puerta cerealera Izq H500 L1126 03.Z.PU.00015	Perfil superior puerta cerealera inferior 30x50 L1120 00.E.PU.26002
+			Refuerzo puerta cerealera inferior 30x50 L432 00.E.PU.26001
+			Chapa puerta cerealera estandar 00.C.PU.26001
+			Angulo puerta cerealera estandar 00.C.PU.26002
+			Refuerzo puerta cerealera L1172 00.O.RF.00038
+			Perfil inferior puerta cerealera estandar grande L1185 00.C.PU.26004
+			Perfil inferior puerta 00.C.PU.00245
+			Porta candado 02.C.PU.00001
+			BISAGRA 3/4 X 70 (CAJON DE HERRAMIENTAS)
+			Refuerzo bisagra puerta cerealeraa L40 00.C.PU.00123
+			Chapa refuerzo traba cerealera superior 00.C.PU.00124
+			Perfil inferior puerta cerealera estandar chico L1185 00.C.PU.26003
+			Soporte ata lona L1160 00.P.PU.00044
+			Tapa refuerzo puerta cerealera interior L1120 00.C.PU.00246
+		Manija inferior puerta 00.O.PU.01000	Manija inferior puerta A (Cartela) 00.C.PU.00023
+			Manija inferior puerta B 00.P.PU.00002
+			Manija inferior puerta C 00.C.PU.00024
+		Conjunto traba inferior cerealera 00.O.PU.20000	Redondo 3/4" L1090 00.P.PU.00047
+			Buje barra inferior
+		Bisagra combinada puerta libro izquierda	BISAGRA HEMBRA ALA L:100mm DERECHA
+			BISAGRA MACHO ALA L:50mm DERECHA
+		Hierro manija traba todo puerta 1,6m 00.O.PU.54000	Redondo 5/8" L1623 00.P.PU.00068
+			Cilindro concentrico manija puerta libro
+			LEVA CIERRE PICO DE PATO (4xunid)
+			Manija inferior puerta libro
+		Omega P/ triangulo tiracadenas H317 (SOPORTE DE TRIANGULO TENSOR DE CADENA)	-
+		Triangulo tira cadenas H315	-
+		Porta candado 02.C.PU.00001	-
+		Arandela plana 3/4"	-
+Parante acoplado P1000 03.Z.PR.00005	Parante lateral H1230 00.C.BA.00113	-	-
+	U traba superior de puerta 00.C.PU.00042	-	-
+	Porta arco tubo 00.B.PU.00001	-	-
+	Soporte union extencion parante 00.C.SP.00406	-	-
+	Placa buje union parante - carrocerias 00.C.SP.00061	-	-
+	Perno anclaje resorte lanza. L56 00.P.PU.00128	-	-
+	Refuerzo parante carroceria 00.C.RF.00222	-	-
+	Triangulo tira cadena 02.P.SP.10000	-	-
+	Omega P/triangulo tiracadena	-	-
+	Tapa interna cierre inferior parante lateral L48 00.C.BA.00216	-	-
+	Cierre inferior parante lateral L220 00.O.PU.00004	-	-
+	Soporte L de parante lateral 00.C.BA.00128	-	-
+	Refuerzo interno parante lateral acopladoL120 H160 00.C.RF.00856	-	-
+	Caño suplemento traba puerta L44 00.B.PU.00003	-	-
+	Traba de puerta central acoplado 00.C.PU.00180	-	-
+	Tuerca 5/8 UNC DORADA	-	-
+	Tuerca 1/2	-	-
+Extencion parante lateral acoplado L1600 03.Z.PR.00006	Buje traba inferior cerealera L50 00.B.PU.00002	-	-
+	Placa parante partido 00.C.SP.00407	-	-
+	Soporte bisagra puerta trasera L 63 00.C.PU.00114	-	-
+	Placa perno union parante - carrocerias 00.C.SP.00063	-	-
+	Parante lateral H550 00.C.BA.00114	-	-
+	Tuerca 1/2" VSW	-	-
+Puerta lateral rebatible H1000 L2221 03.Z.BA.00017	Chapa baranda lateral L2175 H995 00.C.PU.00229	-	-
+	Perfil lateral Baranda H1012 00.C.PU.00113	-	-
+	Tapa L baranda L:2175 00.C.PU.00049	-	-
+	Refuerzo baranda H973 00.C.PU.00112	-	-
+	Perfil superior reforzado baranda L2221 00.C.PU.00421	-	-
+	Conjunto traba inferior L1871 acoplado 03.Z.AX.00048	Hierro 3/4 L1825 00.P.PU.00070	-
+		Herraje U 00.O.PU.02000	Tapa herraje en U 00.C.PU.00026
+			Herraje en U 00.C.PU.00025
+		Bandera 00.O.PU.03000	-
+	Porta candado IZQUIERDO	-	-
+	Porta candado DERECHO 	-	-
+	Manija inferior puerta 00.O.PU.01000	Cartela 00.C.PU.00023	-
+		Manija inferior puerta B 00.P.PU.00002	-
+		Manija inferior puerta C 00.C.PU.00024	-
+	Porta arco armado 00.O.PU.05000	Porta arco 00.C.PU.00028	-
+		Porta arco tubo 00.B.PU.00001	-
+	Manija lateral izquierda P 1000 00.P.PU.00126	-	-
+	Manija lateral derecha P 1000 00.P.PU.00043	-	-
+	Soporte ata lona L700 00.P.PU.00048	-	-
+	Herraje U 00.O.PU.02000	Tapa herraje en U 00.C.PU.00026	-
+		Herraje en U 00.C.PU.00025	-
+	Arandela plana 3/4" cincada	-	-
+	Triangulo tira cadena 02.P.SP.10000	-	-
+	Omega P/triangulo tiracadena	-	-
+U traba superior de puerta 00.C.PU.00430	-	-	-
+Cumbrera acoplado L2307 00.C.CU.00023	-	-	-
+	Arandela plana 1/2 zincada	-	-
+	Porta arco de cumbrera 03.Z.AX.00023	Placa buje union parante - carrocerias 00.C.SP.00061	-
+		Porta arco tubo 00.B.PU.00001	-
+Cumbrera acoplado L2380 00.C.CU.00022	-	-	-
+	Arandela plana 1/2 zincada	-	-
+	Porta arco de cumbrera 03.Z.AX.00023	Placa buje union parante - carrocerias 00.C.SP.00061	-
+		Porta arco tubo 00.B.PU.00001	-
+Union de cumbrera con accesorios 03.Z.CU.00001	Union de cumbrera lateral L130 00.C.CU.00046	-	-
+		Arandela plana 1/2 zincada	-
+	Porta arco de cumbrera 03.Z.AX.00023	Placa buje union parante - carrocerias 00.C.SP.00061	-
+		Porta arco tubo 00.B.PU.00001	-
+J de puertas 02.C.PU.00007	-	-	-
+Tranca acoplado L2450	-	-	-
+Traba tranca acoplado L120	-	-	-

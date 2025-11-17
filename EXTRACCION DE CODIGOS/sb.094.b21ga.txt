@@ -1,0 +1,434 @@
+Bastidor batea 9.40 NG 03.S.BS.00015	Viga izquierda batea 9.40 NG 03.S.VI.00022	Tramo 1 viga izquierda batea 9.40 NG 00.C.VI.00259
+		Tramo 2 viga izquierda batea 9.40 NG 00.C.VI.00260
+		Ala superior viga izquierda batea 9.40 NG 00.C.VI.00261
+		Ala inferior viga izquierda batea 9.40 NG 00.C.VI.00262
+		Refuerzo ala inf de viga batea 00.C.VI.00263
+	Viga derecha batea 9.40 NG 03.S.VI.00023	Tramo 1 viga derecha batea 9.40 NG 00.C.VI.00264
+		Tramo 2 viga derecha batea 9.40 NG 00.C.VI.00265
+		Ala superior viga derecha batea 9.40 NG 00.C.VI.00266
+		Ala inferior viga derecha batea 9.40 NG 00.C.VI.00267
+		Refuerzo ala inf de viga batea 00.C.VI.00263
+	Escuadra espigada tijera Der H395 00.C.TR.00070	-
+	Escuadra espigada tijera Izq H395 00.C.TR.00071	-
+	Travesaño manotas S1010 00.C.TR.00119	-
+	Escuadra direccional H395 00.C.TR.00142	-
+	Travesaño direccional S1010 00.C.TR.00115	-
+	Escuadra travesaños H395 00.C.TR.00114	-
+	Escuadra travesaños H395 Der 00.C.TR.00247	-
+	Travesaño estabilizador direccional S1000 03.S.AX.00031	Soporte estabilizador direccional 00.C.TR.00026
+		Tapa soporte estabilizador direccional 00.C.TR.00027
+		Horquilla amortiguador direccional 00.C.TR.00100
+	Eje vuelco trasero 00.B.SP.00003	-
+	Conjunto soporte bujes abulonado batea 00.C.SP.08000	Placa abulonada soporte bujes batea 00.C.SP.08001
+		Placa lateral soporte bujes batea 00.C.SP.08002
+		Placa refuerzo soporte bujes batea 00.C.SP.08003
+		Buje soldable vuelco trasero 00.B.SP.00001
+		Buje postizo vuelco trasero 00.B.SP.00004
+	Refuerzo inclinado eje vuelco trasero 00.C.RF.00056	-
+	Refuerzo inferior tubo volcador 00.C.SP.00428	-
+	Tope 1/2 eje vuelco trasero 00.C.SP.00038	-
+	Tapa alma de viga - SB.094.B03NA 00.C.VI.00270	-
+	Refuerzo de alma trasera batea 2+1 00.C.RF.00379	-
+	Refuerzo izquierdo de alma trasera batea 2+1 00.C.RF.00378	-
+	Tapa refuerzo alma trasea batea 2+1 00.C.RF.00377	-
+	Refuerzo izquierdo voladizo cuello batea 1+1+1 00.C.RF.00381	-
+	Refuerzo derecho voladizo cuello batea 1+1+1 00.C.RF.00380	-
+	Tapa de viga izquierda bateas actualizadas 2019 00.C.VI.00268	-
+	Tapa de viga bateas actualizadas 2019 00.C.VI.00024	-
+	Tapa interior eje vuelco trasero 00.C.SP.00046	-
+	Tapa exterior eje vuelco trasero 00.C.SP.00045	-
+	Tapa frente de viga SB.089.B21GA 00.C.FA.00190	-
+	Planchuela 5/8 direccional S1010 00.C.TR.00116	-
+	Luces nuevas para batea izq. 03.S.AX.00040	Soporte luces NUEVAS izq batea neumatica 00.C.SP.00295
+		Porta patente semi - acoplado 2024 00.C.SP.00256
+	Luces nuevas para batea der. 03.S.AX.00041	Soporte luces NUEVAS der batea neumatica 00.C.SP.00296
+		Porta patente semi - acoplado 2024 00.C.SP.00256
+	Luces centrales nuevas L743 03.S.AX.00042	Travesaño luces NUEVAS centrales bateas 00.C.SP.00297
+	Soporte de patas de apoyo reforzado 00.C.SP.00201	-
+Paragolpe batea 2023 03.S.PA.00005	Bajada paragolpe 2023 batea 00.C.PA.60004	-
+	Tubo Paragolpe batea 2023 00.C.PA.60003	-
+	Angulo tubo Paragolpe batea 00.C.PA.60001	-
+	Arandelas para buje 00.C.PA.40016	-
+	Soporte de angulo 00.C.PA.60002	-
+	Refuerzo trasero 00.C.PA.60007 (Rev01)	-
+	Refeurzo tubo paragolpe batea 00.C.PA.60006	-
+	Placa refuerzo Trasera 00.C.PA.60005	-
+	Tapa bajada paragolpe 2023 00.C.PA.60008	-
+	Tapa Paragolpe 2023 00.C.PA.60009	-
+	Perno traba resorte 02.T.PA.10008	-
+	Perno 7/8" paragolpe 2023 00.C.PA.60013	-
+	Chaveta tipo "R" 00.C.PA.60011	-
+	BULON 7/8 X 187 MM PARAGOLPES CON LOGO	-
+	Tuerca 7/8"	-
+	Resorte de paragolpe	-
+Conjunto chapon S1010 - P1000-1300 03.S.CH.00027	Chapon S1010 - P1000-1300 00.C.CH.24001	-
+	Refuerzo longitudinal 2 pernos L631 H65 00.C.CH.00012	-
+	Refuerzo longitudinal L265 H65 00.C.CH.00013	-
+	Refuerzo transvesal de perno S1010 H65 00.C.CH.00052	-
+	Refuerzo transversal de perno S1010 H100 00.C.CH.00018	-
+	Plato perno de rey JOST 02.A.CH.00001	-
+	Perno de rey 2" JOST 02.A.CH.00002	-
+Soporte cilindro inferior Batea armado 00.C.SP.07000	Soporte inferior cilindro Batea 00.C.SP.07001	-
+	Tapa soporte inferior cilindro Batea 00.C.SP.07002	-
+	Buje hidraulico inferior 02.B.OT.00008 (PIEZA N°7)	-
+	"buje L70 , Diam: 52mm 00.B.SP.00010
+ 
+  00.B.SP.00010"	-
+	Perno Inferior 470mm - 02.P.ES.00074(Rev.01)	-
+Soporte valvula batea - bajo 00.C.SP.00215	-	-
+CAJON 8783 - A1000 03.S.CJ.00006	Cajon de herramientas luparini 1000 (8783)	-
+	Soporte cajon izq herramienta Luparini 00.C.SP.00255	-
+	Soporte cajon der espigado herramienta Luparini 00.C.SP.00292	-
+Soporte TrCM Acoplado viga agujereada 00.C.SP.00280 (Rev 02)	-	-
+Soporte tanque aire RG - batea jumbera y semi 00.C.SP.00237	-	-
+Soporte tanque RG espigado 00.C.SP.00240	-	-
+Soporte tanque RG espigado Derecho 00.C.SP.00361	-	-
+Soporte caja de comando direccional 00.C.SP.00156	-	-
+Soporte kit ABS-EBS Fusionado 00.C.SP.00073	-	-
+Conjunto portauxilio malacate H167 Abulonado 03.S.AX.00045	Escuadra izq cuerpo portauxilio batea 00.C.SP.90001	-
+	Escuadra der cuerpo portauxilio batea 00.C.SP.90002	-
+	Refuerzo union portauxilio batea 00.C.SP.60005	-
+	Refuerzo central portauxilio batea 00.C.SP.60004	-
+	Sujeccion inferior portauxilio 00.C.SP.61000	Sujeccion inferio L portauxilio 00.C.SP.60006
+		Sujeccion inferior U portauxilio 00.C.SP.60007
+	Criquet portauxilio 00.C.SP.62000	Tubo criquet portauxilio 00.B.SP.60010
+		Rueda traba criquet portauxilio 00.C.SP.60009
+		Tuerca EXAGONAL USS G5 1/4
+		Chaveta espiga 80mm
+	Traba criquet portauxilio 00.C.SP.60008	-
+	Refuerzo escuadra porta-auxilio batea 00.C.SP.60011	-
+	Tapa porta auxilio malacate 00.C.SP.00455	-
+Conjunto fijo soporte tijera de batea 00.C.SP.18000	Soporte abulonado tijera de batea 00.C.SP.00130	-
+	Refuerzo soporte abulonado tijera de batea 00.C.RF.00144(Rev01)	-
+	Placa abulonada tijera de batea 00.C.SP.00131	-
+	Buje De.63 - Di.45 - L.70 - 00.B.OT.00017	-
+Conjunto soporte guardabarros 2 ejes batea 03.S.GB.00010	Soporte guardabarro L690 00.C.SP.00308	-
+	Placa soporte guardabarro abulonado 00.C.SP.00180	-
+Conjunto soporte guardabarros direccional batea 03.S.GB.00011	Soporte guardabarro L690 00.C.SP.00308	-
+	Placa soporte guardabarro abulonado 00.C.SP.00180	-
+Soporte PL Bajo Viga 00.C.SP.00452	-	-
+Bajada defensa a 90° D798 H540 Izquierda 03.S.PL.00033	Anclaje articulado proteccion lateral 00.C.PL.00032	-
+	Anclaje articulado1 proteccion lateral Batea 00.C.PL.00011	-
+	Placa desmontable apoyo proteccion lateral 00.C.PL.00013	-
+	Perno traba bajada defensa lateral	-
+	Cadena perno traba bajada defensa lateral	-
+	Arandela plana 1/2" zincada	-
+Bajasa defensa a 90° D798 H540 Derecha 03.S.PL.00032	Anclaje fijo proteccion lateral batea L780 00.C.PL.00031	-
+	Anclaje articulado2 proteccion lateral Batea 00.C.PL.00015	-
+	Placa desmontable apoyo proteccion lateral 00.C.PL.00013	-
+	Perno traba bajada defensa lateral	-
+	Cadena perno traba bajada defensa lateral	-
+	Arandela plana 1/2" zincada	-
+Proteccion lateral chapa L1175 03.S.PL.00034	Larguero proteccion lateral 1000 01.C.PL.00032	-
+Ensamblaje sop cadena trasera 00.C.SP.26000(Rev01)	Placa sop cadena batea 00.C.SP.00194(Rev01)	-
+	Sop cadena batea 00.C.SP.00195(Rev01)	-
+	Ref sop cadena batea 00.C.SP.00196	-
+Ensamblaje sop cadena trasera izquierda 00.C.SP.26001(Rev01)	Placa sop cadena batea 00.C.SP.00194(Rev01)	-
+	Sop cadena batea 00.C.SP.00195(Rev01)	-
+	Ref sop cadena batea 00.C.SP.00196	-
+Soporte manija patas armado - Batea 03.S.AX.00027	Caño 60x40 - L750 00.E.SP.00007	-
+	Soporte manija patas - Batea 00.C.AX.00018	-
+	Tapa guia soporte manija patas - Batea 00.C.SP.00066	-
+	Traba soporte manija patas 00.C.SP.00065	-
+	Placa desmontable apoyo proteccion lateral 00.C.PL.00013	-
+Tanque de agua batea 03.S.AX.00022	Caño 60x40 - L750 00.E.SP.00007	-
+	Placa soporte tanque de agua abulonado 00.C.SP.00187 (Rev01)	-
+Subconjunto riendas L580-470 - S1025 03.S.AX.00044	Oreja de sujeccion patas 00.C.SP.00154	-
+	Soporte central riendas de patas 00.C.SP.00153	-
+	Riendas patas de apoyo L580 00.C.RF.00189	-
+Cadena de gancho	Rosca cadena banana CV	-
+	Eslabon cadena puerta CV	-
+Guia C pasacables 00.C.AX.00014	-	-
+Esqueleto balde batea 50m3 9.40m 03.Z.ES.00010	Travesaño Inferior Delantero 00.C.ES.00065	-
+	Larguero Inferior Batea 2460 00.C.ES.00078	-
+	Larguero Inferior - Cantidad 6 00.C.ES.00069	-
+	Travesaño central estructura inferior balde 00.C.TR.00099	-
+	Travesaño Faja Central 00.C.RF.00097	-
+	Travesaño Transversal Trasero 00.C.TR.00098	-
+	Larguero trasero medio - SB.094.C00KR L1480 H76 00.C.ES.00265	-
+	Travesaño partido trasero balde batea L680 H56 00.C.ES.00266	-
+	Costilla inferior trasera - SB.094.C00KR L1992 H96 00.C.ES.00267	-
+	Larguero inferior trasero - SB.094.C00KR L1600 00.C.ES.00275	-
+	Larguero Inferior ext balde L2310 00.C.ES.00068	-
+	Larguero Inferior Bajo Pestaña Batea 860 00.C.ES.00079	-
+	Refuerzo Inferior Faja 00.C.RF.00101	-
+	Costilla inferior batea 00.C.RF.00103	-
+	Refuerzo interior esqueleto frontal balde 00.C.RF.00213	-
+	tapa parante delantero inferior 00.C.RF.00122	-
+	Parante Lateral Izquierdo Inferior 00.C.RF.00102	-
+	Parante Lateral Derecho Inferior 00.C.RF.00106	-
+	Costilla trasera diagonal batea 9.4m 00.C.ES.00268	-
+	Cumbrera balde batea L3256 00.C.CU.00250	-
+	Tubo Superior Cumbrera Derecha Central 00.C.CU.00074	-
+	Cumbrera delantera DERECHA balde batea 9.4m 00.C.CU.00251	-
+	Cumbrera delantera IZQUIERDA balde batea 9.4m 00.C.CU.00252	-
+	Refuerzo espigado costilla trasera diagonal balde 00.C.RF.00469	-
+	Tapa lateral Parante Delantero 00.C.RF.00123	-
+	Costilla lateral izquierda balde 00.C.BA.00106	-
+	Placa Fija Soporte Bujes 00.C.SP.00115	-
+	Costilla lateral derecha balde 00.C.BA.00107	-
+	Escuadra trasera exterior 00.C.RF.00105(Rev01)	-
+	Escuadra trasera exterior 00.C.RF.00104	-
+	Tapa izquierda parante delantero 00.C.SP.00085(Rev01)	-
+	Tapa derecha parante delantero 00.C.SP.00521	-
+	Refuerzo union de largueros batea 00.C.RF.00118	-
+	Tapa inferior base batea 00.C.ES.00175	-
+	Refuerzo interior esqueleto trasero balde 00.C.RF.00214(Rev01)	-
+	Refuerzo sobre baranda L400 00.C.RF.00884	-
+	Refuerzo interior costilla en L 00.C.RF.00470	-
+guia de balde batea 00.C.SP.00084	-	-
+Gancho para colgar batea 00.C.SP.00306	-	-
+Forro de batea 9,4m 30m3 03.Z.FR.00003	Piso batea 1730x255 00.C.ES.00274	-
+	Piso Batea 1480 x 1730 00.C.ES.00066	-
+	Lateral batea L1100 00.C.ES.00269	-
+	Lateral batea L2450 00.C.ES.00270	-
+	Lateral batea L2950 00.C.ES.00271	-
+	Lateral batea delantero DERECHO L3100 00.C.ES.00272	-
+	Lateral batea delantero IZQUIERDO L3100 00.C.ES.00273	-
+	Ata lona baldes 00.C.SP.00146	-
+Frente batea 9,4 30m3 03.Z.FE.00011	Chapon Frontal 00.C.PU.00145	-
+	Tubo Superior Cilindro 00.C.RF.00107	-
+	Chapa Refuerzo Cilindro 00.C.RF.00120	-
+	Refuerzo Delantero Chapon Mayor 00.C.RF.00108	-
+	Refuerzo Delantero Chapon Inclinado 00.C.RF.00100	-
+	Techo Superior Delantero 00.C.CU.00070	-
+	Conjunto anclaje superior batea 03.Z.AX.00038	Soporte Superior Cilindro 00.C.SP.00101 Rev01
+		Buje Di 50 - De 70 - L45 (PIEZA nº 4) 02.B.OT.00009
+		Perno superior 133mm (PIEZA nº 2) 02.P.ES.00073
+		Buje hidraulico superior 2 (PIEZA Nº 5) 02.B.OT.00016
+		Separador de grillon 19mm (PIEZA Nº 17) 00.B.OT.00016
+		Traba perno cilindro 00.C.SP.00214
+		Refuerzo Placas Superiores 00.C.RF.00119
+	Ata lona baldes 00.C.SP.00146	-
+	Escalera frontal BATEA 30m3 03.Z.AX.00037	Caño Escalera 00.C.OT.00118
+		Perfil Inferior Escalera frontal 00.C.OT.00117
+		Perfil Izquierdo 1 00.C.OT.00116
+		Perfil Derecho 00.C.OT.00115
+		Anclaje Escalera Inferior 00.C.OT.00114
+		Soporte Superior escalera frontal 00.C.OT.00113
+		Escalon Chapa Rayada 00.C.OT.00012
+		Anclaje escalera inferior con corredera 00.C.OT.00121
+	Parante delantero L1224 IZQUIERDO 00.C.BA.00105	-
+	Parante delantero L1224 DERECHO 00.C.BA.00397	-
+	Tapa Techo Izquierdo 00.C.CU.00071	-
+	Refuerzo Techo Interior Izquierdo 00.C.RF.00109(Rev01)	-
+	Tapa Techo Derecho Nueva 00.C.CU.00072	-
+	Refuerzo Techo Interior Derecho Nuevo 00.C.RF.00111	-
+	CONJUNTO ESCALERA 300mm 03.Z.AX.00017	Escalor interior batea L780 00.O.AX.00001
+	Soporte frontal balde batea 00.C.SP.00511	-
+Escalera lateral balde 03.Z.AX.00069	Escalon Lateral Chapa Rayada 00.C.OT.00011	-
+	Soporte Escalera Lateral 00.C.SP.00106	-
+Escalor interior batea L780 00.O.AX.00001	-	-
+Puerta esquinas triangular balde de batea 9,4m 30m3 H1520 03.Z.PT.00012	Costilla trasera batea L1154 00.C.PU.00817	-
+	Horizontal inferior puerta esquinas triangular L1960 00.C.PU.00819	-
+	Cumbrera Superior 00.C.PU.00150	-
+	Refuerzo Central Compuerta 00.C.PU.00148	-
+	Chapa puerta batea esquinas triangular 00.C.PU.00820	-
+	Angulo guia ventanilla batea 00.C.PU.00149 (Rev01)	-
+	Chapa Puerta 00.C.PU.00151	-
+	Bisagra Inferior 00.C.PU.00156	-
+	Articulacion Central 00.C.PU.00152	-
+	Guia Soldable 00.C.PU.00154	-
+	Manija 00.C.PU.00153	-
+	Caño horizontal 00.E.PU.00021	-
+	Angulo 1'1-4 x 3-16 00.E.PU.00019 (Rev01)	-
+	Soporte Manija 00.C.PU.00155	-
+	Arandela Tope 00.C.PU.00157	-
+	Rueda Traba - Compuerta Chica 00.C.SP.00105	-
+	Diagonal puerta esquinas triangular 00.C.PU.00821	-
+	Soporte Manija Izq 00.C.SP.00111	-
+	Traba - Puerta Chica 00.C.SP.00112	-
+	Buje anclaje superior grilon 2 2 (PIEZA nº 8) 00.B.OT.00014(Rev01)	-
+	Tope Cierre Gancho Cierre Compuerta Batea 00.C.SP.00113	-
+	Traba Gancho Porton 00.C.SP.00110	-
+	Ata lona baldes 00.C.SP.00146	-
+	Pasador bisagra compuesta 00.P.PU.00096	-
+	Porta candado	-
+	Soporte izquierdo puerta batea 03.Z.AX.00039	Placa Soporte Compuerta 00.C.SP.00309
+		Soporte Plegado Izq 00.C.SP.00088
+		Buje anclaje superior 1 (PIEZA nº 15) 00.B.OT.00005
+		Buje anclaje superior 3 (PIEZA nº 11) 02.B.OT.00006
+		Buje anclaje superior 2 2 02.B.OT.00014
+		Bisagra Compuerta Buje 00.C.SP.00099
+	Soporte derecho puerta batea 03.Z.AX.00040	Soporte Plegado 00.C.SP.00086
+		Buje Anclaje Superior 1 00.B.OT.00005
+		Placa Soporte Compuerta 00.C.SP.00309
+		Buje anclaje superior 3 (PIEZA nº 11) 02.B.OT.00006
+		Buje anclaje superior 2 2 02.B.OT.00014
+		Bisagra Compuerta Buje 00.C.SP.00099
+		Placa Soporte Compuerta 00.C.SP.00309
+	Refuerzo exterior esquinas puerta pendular 00.C.PU.00822	-
+	Tapa costilla trasera batea 9.4m 00.C.PU.00823	-
+	Costilla trasera batea 9,4m L1150 00.C.PU.00818	-
+	Subconjunto cierre puerta trasera batea 03.Z.AX.00047	Traba media puerta batea 00.C.PU.00794
+		Traba media puerta batea 00.C.PU.00795
+		Bulon parante 7/8 x 2 c/tuerca
+Porta arco interno 02.C.AX.00001	Buje traba inferior cerealera L50 00.B.PU.00002	-
+	Placa porta-arco batea 50x48 00.C.PU.00824	-
+Soporet de tijera L3600 balde 9,4m 03.Z.SP.00001	Corredera tijera izquierda 00.C.ES.00074(Rev01)	-
+	Soporte guia de tijera balde 9.40 00.C.RF.00471	-
+	Planchuela union guia tijera batea 00.C.SP.00482	-
+	Arandela 00.C.SP.00100	-
+Tubo pasacables balde batea L2300 00.O.LU.00006	-	-
+Tubo pasacables balde batea L2500 00.O.LU.00005	-	-
+Tubo pasacables balde batea L1300 00.O.LU.00004	-	-
+Tubo pasacables balde batea L100 00.O.LU.00003	-	-
+Tubo pasacables balde batea L500 00.O.LU.00002	-	-
+Conjunto manija trasera balde escalado BALDE 9,6m 03.Z.AX.00029	Bisagra Fija 00.C.SP.00107	-
+	Bisagra Movil 00.C.SP.00108	-
+	Perno 1 02.C.ES.00071	-
+	Manija trasera balde escalado 00.C.OT.20001	-
+	Perno 2 02.C.ES.00072	-
+	Gancho Balde batea 00.C.SP.00109	-
+Traba gancho de puerta de batea 9,4m 03.Z.AX.00028	Gancho Cierre Compuerta Batea 00.C.SP.00104	-
+	"Union Cadena y Gancho Cierre Compuerta  00.C.SP.00103
+ Batea 00.C.SP.00103"	-
+	Soporte Gancho Cierre Compuerta Batea 00.C.SP.00090	-
+	Soporte gancho cierre compuerta batea 00.C.SP.00370	-
+	Buje Anclaje Superior 3 02.C.OT.00006(Rev01)	-
+	Buje anclaje superior grilon 2 2 (PIEZA nº 8) 00.B.OT.00014	-
+Tijera balde de batea L3600 03.Z.AX.00021	Tubo tijera L3600 00.C.ES.15001	-
+	Agarre tijero trasero 00.C.ES.15002	-
+	Agarre superior plegado 00.C.ES.15003	-
+	Perno tijera L602 00.P.SP.00008	-
+	Perno tijera L720 00.P.SP.00009	-
+	Agarre eje tijera 00.C.ES.15004	-
+	Escuadra agarre trasero 00.C.ES.15005	-
+	Anclaje corredera balde batea 30m3 00.C.SP.00305	-
+	Buje De.63 - Di.45 - L.60 (PIEZA Nº 12) 00.B.SP.00007	-
+Esqueleto balde batea 9.40m	Travesaño inferior delantero 00.C.ES.00065	-
+	Larguero inferior batea 2460 00.C.ES.00078	-
+	Larguero inferior L2310 00.C.ES.00069	-
+	Travesaño central estructura inferior balde 00.C.TR.00099	-
+	Travesaño faja central 00.C.RF.00097	-
+	Travesaño transversal trasero 00.C.TR.00098	-
+	Larguero trasero medio - SB.094.C00KR 01.C.ES.18003	-
+	Travesaño partido trasero balde batea 01.C.TR.00053	-
+	Costilla inferior trasera - SB.094.C00KR 01.C.ES.18001	-
+	Larguero inferior trasero - SB.094.C00KR 01.C.ES.18002	-
+	Larguero inferior ext balde L2310 00.C.ES.00068	-
+	Larguero infeiror bajo pestaña batea 860 00.C.ES.00079	-
+	Refuerzo inferior faja 00.C.RF.00101	-
+	Costilla inferior batea 00.C.RF.00103	-
+	Tapa parante delantero inferior 00.C.RF.00122	-
+	Refuerzo interior esqueleto frontal balde 00.C.RF.00213	-
+	Parante lateral izquierdo inferior 00.C.RF.00102	-
+	Parante lateral derecho inferior 00.C.RF.00106	-
+	Costilla trasera diagonal batea 9.4m 01.C.ES.19001	-
+	Cumbrera balde batea L3256 01.C.ES.19004	-
+	Tubo superior cumbrera derecha central 00.C.CU.00074	-
+	Cumbrera delantera balde batea 9.4m 01.C.ES.19005	-
+	Tapa izquierda parante delantero 00.C.SP.00085(Rev1)	-
+	Refuerzo union de largueros batea 00.C.RF.00118	-
+	Tapa inferior base batea 00.C.ES.00175	-
+	Refuerzo interior esqueleto trasero balde 00.C.RF.00214(Rev01)	-
+	Refuerzo espigado costilla trasera diagonal 01.C.RF.00047(Rev01)	-
+	Tapa lateral parante delantero 00.C.RF.00123	-
+	Costilla lateral izquierda balde 00.C.BA.00106	-
+	Placa fija soporte bujes 00.C.SP.00115	-
+	Escuadra trasera interior 00.C.RF.00105(Rev01)	-
+	Traba gancho de puerta de balde 00.C.SP.34000	Soporte gancho cierre compuerta batea 00.C.SP.00090
+		Gancho cierre compuerta batea 00.C.SP.00104
+		Union cadena y gancho cierre compuerta batea 00.C.SP.00103
+		Buje anclaje superior 3 (Pieza N°11) 02.B.OT.00006(Rev01)
+		Buje anclaje superior 2 2 Grillon 00.B.OT.00014(Rev01)
+	Conjunto manija trasera balde escalado 00.C.OT.20002	Bisagra fija 00.C.SP.00107
+		Bisagra movil 00.C.SP.00108
+		Perno 1 02.C.ES.00071
+		Manija trasera balde escalado 00.C.OT.20001
+		Perno 2 02.C.ES.00072
+		Gancho balde batea 00.C.SP.00109
+Forro balde batea 9.40m (4mm)	Piso batea 1730x255 01.C.ES.00021	-
+	Piso batea 1480 x 1730 00.C.ES.00066	-
+	Lateral batea L1100 01.C.CH.00018	-
+	Lateral batea L2450 01.C.CH.00017	-
+	Lateral batea L2950 01.C.CH.00016	-
+	Lateral batea delantero L3100 01.C.CH.00015(Rev03)	-
+	Ata lona baldes 00.C.SP.00146	-
+Extension balde batea 50m3 9.40m	Lateral trasero extension 50m3 batea 9.4m N12 01.C.CH.00034	-
+	Lateral extension 50m3 - L2465 N12 01.C.CH.00035	-
+	Lateral extension 50m3 - L2950 N12 01.C.CH.00036	-
+	Lateral delantero extension 50m3 batea 9.4m N12 01.C.CH.00037	-
+	Refuerzo interior visera balde 50m3 N12 01.C.CH.00039	-
+	Costilla extension 50m3 batea 9.4m 00.C.BA.00294	-
+Frente balde batea 50m3	Tubo superior cilindro 00.C.RF.00107	-
+	Chapa refuerzo cilindro 00.C.RF.00120	-
+	Refuerzo delantero chapon mayor 00.C.RF.00108	-
+	Refuerzo delantero chapon inclinado 00.C.RF.00100	-
+	Refuerzo delantero chapon mayor 50m3 00.C.RF.00204	-
+	Refuerzo delantero chapon inclinado 50m3 00.C.RF.00203	-
+	Visera batea 11,2m 01.C.CU.00012	-
+	Extension frente balde 9.40m 50m3 01.C.CH.00038	-
+	Lateral visera batea 50m3 00.C.BA.00295	-
+	Conjunto anclaje superior batea 00.C.ES.15000	Soporte superior cilindro 00.C.SP.00101(Rev01)
+		Buje Di 50 - De 70 - L45 (PIEZA nº 4) 02.B.OT.00009(Rev 01)
+		Perno superior 133mm (PIEZA nº 2) 02.P.ES.00073(Rev01)
+		Buje hidraulico superior 2 (PIEZA Nº 5) 02.B.OT.00016(Rev02)
+		Separador de grillon 19mm (PIEZA Nº 17) 00.B.OT.00016
+	Refuerzo placas superiores 00.C.RF.00119	-
+	Extension 50m3 parante delantero batea 9.4m 00.C.BA.00296(Rev01)	-
+	Chapon frontal 00.C.PU.00145	-
+	Soporte 3 marias 00.C.SP.00089	-
+	Escalera balde 9.40m 50m3 00.C.OT.80000	Caño lateral escalera 9.40 50m3 00.P.OT.80001
+		Perfil inferior escalera frontal 00.C.OT.00117
+		Perfil izquierdo escalera 11.2m 00.C.OT.50002
+		Perfil derecho escalera 11.2m 00.C.OT.50001
+		Anclaje escalera inferior 00.C.OT.00114
+		Soporte superior escalera frontal 00.C.OT.00113
+		Escalon chapa rayada 00.C.OT.00012
+		Placa soporte escalera 00.C.SP.00102(codificar)
+		Ata lona baldes 00.C.SP.00146
+Puerta pendular balde batea 50m3	Chapa puerta batea esquinas triangular 01.C.PU.10001	-
+	Chapon extension puerta balde 9.40m 50m3 00.C.PU.00514	-
+	Travesaño superior puerta balde 11.2m 01.C.PU.11002	-
+	Travesaño intermediol puerta batea 40m3 01.C.PU.00011	-
+	Vertical puerta balde 9.40m 50m3 00.C.PU.00513	-
+	Refuerzo central superior para puerta liviana 01.C.PU.00050	-
+	Diagonal puerta esquinas triangular 01.C.PU.10004	-
+	Horizontal inferior puerta esquinas triangular 01.C.PU.10002	-
+	Refuerzo central compuerta 00.C.PU.00148	-
+	Caño 40 x 40 horizontal 00.E.PU.00021	-
+	Angulo 1'1-4 x 3-16 00.E.PU.00019 (Rev01)	-
+	Angulo Inferior 1'1-4 x 3-16 00.E.PU.00020	-
+	Angulo guia ventanilla batea 00.C.PU.00149 (Rev01)	-
+	Chapa Puerta 00.C.PU.00151	-
+	Bisagra Inferior 00.C.PU.00156	-
+	Articulacion Central 00.C.PU.00152	-
+	Guia Soldable 00.C.PU.00154	-
+	Manija 00.C.PU.00153	-
+	Soporte Manija 00.C.PU.00155	-
+	Soporte Manija Izq 00.C.SP.00111	-
+	Arandela Tope 00.C.PU.00157	-
+	Rueda Traba - Compuerta Chica 00.C.SP.00105	-
+	Traba - Puerta Chica 00.C.SP.00112	-
+	Refuerzo L de puerta 01.C.PU.00051	-
+	Bisagra compuerta buje 00.C.SP.00099	-
+	Buje anclaje superior 3 (Pieza N°11) 02.B.OT.00006(Rev01)	-
+	Buje anclaje superior 2 2 Grillon 00.B.OT.00014(Rev01)	-
+	Soporte izquierda puerta batea 00.C.PU.75000	Soporte plegado izq 00.C.SP.00088
+		Placa soporte compuerta 00.C.SP.00309
+		Buje anclaje superior 1 (PIEZA nº 15) 00.B.OT.00005
+	Soporte derecha puerta batea 00.C.PU.76000	Soporte plegado izq 00.C.SP.00088
+		Placa soporte compuerta 00.C.SP.00309
+		Buje anclaje superior 1 (PIEZA nº 15) 00.B.OT.00005
+	Extension 50m3 parante trasero batea 9.4m 00.C.ES.00159(Rev01)	-
+	Escuadra batea sobrebaranda 00.C.SP.00197	-
+	Traba gancho porton 00.C.SP.00110	-
+	Tope cierre ganchi cierre compuerta batea 00.C.SP.00113	-
+Guia de tijera batea 9.4m 01.C.SP.17000(Rev01)	Corredera tijera izquierda 00.C.ES.00074(Rev01)	-
+	Arandela 00.C.SP.00100	-
+	Planchuela union guia tijera batea 01.C.SP.00075	-
+	Soporte guia de tijera balde 9.40 01.C.SP.17001(Rev02)	-
+Guia de balde batea 00.C.SP.00084	-	-
+Soporte luces 00.C.SP.00092	-	-
+Escalon escaleras interior300 mm	-	-
+Peldaño escalera lateral 00.C.OT.40000	Escalon Lateral Chapa Rayada 00.C.OT.00011	-
+	Soporte Escalera Lateral 00.C.SP.00106	-
+Porta arco interno 02.C.AX.00001	Caño porta arco 00.B.PU.00001	-
+	Placa porta arco	-
+Tubo pasacables balde batea L500 pasacable L500	-	-
+Tubo pasacables balde batea L100 pasacable L100	-	-
+Tubo pasacables balde batea L1300 pasacable L1300	-	-
+Tubo pasacables balde batea L2500 pasacable L2500	-	-
+Tubo pasacables balde batea L2300 pasacable L2300	-	-
+refuerzos costillas	Refuerzo interior costilla en L 01.C.RF.00056	-

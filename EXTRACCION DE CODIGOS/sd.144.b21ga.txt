@@ -1,0 +1,235 @@
+Bastidor SD.144.B21GA 03.S.BS.00014	Viga izquierda SD.144.B21GA 03.S.VI.00020	Alma sider 14,4 E 00.C.VI.00258
+		Tramo 2 viga semirremolque 14.40 00.C.VI.00257
+		Alma garganta semi sider 14,4 00.C.VI.00254
+		Ala de viga INFERIOR - SM.144.B21NA 00.C.VI.00256
+		Ala de viga superior - SM.144.B03NA 00.C.VI.00255
+		Planchuela refuerzo cuello 01.C.RF.00126
+	Viga derecha SD.144.B21GA 03.S.VI.00019	Alma sider 14,4 A 00.C.VI.00252
+		Tramo 2 viga semirremolque 14,40 00.C.VI.00253
+		Alma garganta semi sider 14,4 00.C.VI.00254
+		Ala de viga INFERIOR - SM.144.B21NA 00.C.VI.00256
+		Ala de viga superior - SM.144.B03NA 00.C.VI.00255
+		Planchuela refuerzo cuello 01.C.RF.00126
+	Tapa de viga H150 00.C.VI.00269	-
+	TELERA 2570 H130 00.C.TE.00008	-
+	Telera lateral L845 00.C.TE.00014	-
+	Telera central L865 00.C.TE.00002	-
+	Faldon trasero H180 L2500 S1000 01.C.FA.00045	-
+	Faldon delantero L2500 01.C.FA.00046	-
+	Faldon lateral L3600 e4,75 00.C.FA.00063	-
+	Planchuela 3/4" direccional S1000 00.C.TR.00048	-
+	Travesaño manotas S1000 espigado 00.C.TR.00105	-
+	Travesaño direccional S1000 00.C.TR.00047	-
+	Travesaño S1000 00.C.TR.00005	-
+	Escuadra travesaño izq H445 00.C.TR.00052	-
+	Escuadra travesaño der H445 00.C.TR.00051	-
+	ESCUADRA DIRECCIONAL H445-00.C.TR.00103	-
+	HORQUILLA AMORTIGUADOR DIRECCIONAL-00.C.TR.00100	-
+	TAPA SOPORTE ESTABILIZADOR DIRECCIONAL-00.C.TR.00027	-
+	SOPORTE ESTABILIZADOR DIRECCIONAL-00.C.TR.00026	-
+	Telera partida central alma viga L865 S1000 00.C.TE.00044	-
+	Soportres patas de apoyo semi N.G. 00.C.SP.00229	-
+	Porta patente semi - acoplado 2024 00.C.SP.00256	-
+	Soporte taco de goma 00.C.SP.00228	-
+	Refuerzo de piso H30 L3000 00.C.RF.00031	-
+	Refuerzo de piso H30 L2300 00.C.RF.00040	-
+	Refuerzo parante sider 00.C.RF.00383	-
+	Refuerzo parante sider 00.C.RF.00384	-
+	ENGANCHE S1000 ARMADO-00.C.SP.13000	Enganche S1000 00.C.SP.13001
+		PLACA REFUERZO DE ENGANCHE- 00.C.SP.13002
+	Sujetador precinto para carga - semi 00.C.SP.00377	-
+Chapon P1200-1500 03.S.CH.00011	Chapon S1000 - P1200-1500 00.C.CH.00054	-
+	Refuerzo longitudinal 2 pernos L625 H104 00.C.CH.00010	-
+	Refuerzo transversal de perno S1000 H118 00.C.CH.00009	-
+	PERNO DE REY 2" JOST- 02.A.CH.00002	-
+	PLATO PERNO DE REY JOST- 02.A.CH.00001	-
+Porta auxilio doble semi 00.C.SP.50000	Omega porta auxilio doble 00.C.SP.50001	-
+	Soporte porta auxilio doble 1 00.C.SP.50002	-
+	Bajada porta auxilio doble 1 00.C.SP.50004	-
+	Bajada porta auxilio doble 1 00.C.SP.50005	-
+	Travesaño bajada porta auxilio doble 00.C.SP.50006	-
+	Escuadra refuerzo porta auxilio doble 00.C.SP.50007	-
+	Placa 3/16 - 100x100 00.C.SP.50008	-
+	Refuerzo lanza y portaauxilio 00.C.RF.00044	-
+	Tensor porta auxilio doble 00.C.SP.50009	-
+		Tuerca autofrenante SAE 5/8"
+	Travesaño medio porta auxilio doble 00.C.SP.50012	-
+	Soporte Porta Auxilio y Rosca 00.O.SP.01000	PLACA VARILLA SUJEC AUXILIO 00.C.SP.50015
+		Varilla roscada 3/4" porta-auxilio 00.O.SP.00001
+		Tuerca c/manija rosca porta auxilio 00.O.SP.02000
+		MANIJA p TUERCA Y VARILLA SUJ RUEDA AUXILIO 00.C.SP.50017
+		U traba porta auxilio 00.C.SP.50016
+	Bulon 1/2" 1 1/2" (COD 110)	-
+	Tuerca autofrenante 1/2" ROSCA 12	-
+	Bulon USS 5/8 x 1 1/2 G.5 dorado (COD 1131)	-
+Subconjunto cajon grande L1000 03.S.CJ.00002	CAJON DE HERRAMIENTAS 1000	-
+	Soporte cajon de herramientas semi 00.C.SP.00018	-
+	Soporte cajon de herramientas semi 00.C.SP.00017	-
+	Escuadra refuerzo cajon de herramientas bi-vuelco jumbera 00.C.RF.00215	-
+Paragolpe 2024 00.C.PA.70000	Tapa bajada paragolpe 2018 00.C.PA.40002	-
+	Bajada paragolpe ensayo 2022 00.C.PA.70003	-
+	Bajada paragolpe ensayo 2022 00.C.PA.70002	-
+	Tapa bajada paragolpe 2024 00.C.PA.70004	-
+	Bajada paragolpe 2018 Rev04 00.C.PA.70001	-
+	Refuerzo trasero paragolpe 2024 00.C.PA.70008	-
+	Pañuelo refuerzo paragolpe 00.C.PA.70007	-
+	Tubo paragolpe batea 2023 00.C.PA.60003	-
+	Angulo tubo paragolpe batea 00.C.PA.60001	-
+	Tapa paragolpe 2023 00.C.PA.60009	-
+	Soporte de angulo 00.C.PA.60002	-
+	Perno traba resorte 02.T.PA.10008	-
+	Arandelas para buje 00.C.PA.40016	-
+	Perno 7/8" paragolpe 2023 00.C.PA.70005	-
+	Chaveta tipo "R" 00.C.PA.60011	-
+	BULON 7/8 X 187 MM PARAGOLPES CON LOGO	-
+	Tuerca 7/8"	-
+	Resorte de paragolpe	-
+Escuadra exterior H465 00.C.RF.00035	-	-
+Guardabarros direccional 1700 03.S.GB.00003	Soporte guardabarros 00.C.SP.00044	
+	Placa soporte guardabarro abulonado 00.C.SP.00180	
+	Soporte L guardabarros 790 00.C.SP.00166	
+Guardabarros 2 ejes D2600 03.S.GB.00004	Soporte guardabarros 00.C.SP.00044	
+	Placa soporte guardabarro abulonado 00.C.SP.00180	
+	Soporte L guardabarros 790 00.C.SP.00166	
+Ensamble riendas 03.S.AX.00009	Riendas patas de apoyo L580 00.C.RF.00189	-
+	Riendas patas de apoyo L470 00.C.RF.00190	-
+	Soporte central riendas de patas 00.C.SP.00153	-
+	Oreja de sujeccion patas 00.C.SP.00154	-
+Bajada armada PL 03.S.PL.00023	Anclaje fijo proteccion lateral semi 00.C.PL.00003	-
+	Anclaje articulado proteccion lateral 00.C.PL.00002	-
+	Perno traba bajada defensa lateral	-
+	Cadena perno traba bajada defensa lateral	-
+	Arandela plana 1/2" zincada	-
+Proteccion lateral chapa L2190 para cajon 03.S.PL.00031	Larguero proteccion lateral L1800 00.C.PL.01800	-
+	Terminacion larguero protec lateral 1 00.C.PL.00008	-
+Proteccion lateral chapa L810 03.S.PL.00008	Proteccion lateral chapa L810 03.S.PL.00008	-
+Proteccion lateral chapa L1375 03.S.PL.00020	Larguero proteccion lateral L1200 00.C.PL.01200	-
+Soporte tanque aire RG 00.C.SP.00237	-	-
+Soporte tanque RG espigado Derecho 00.C.SP.00361	-	-
+Soporte tanque RG espigado 00.C.SP.00240	-	-
+Soporte tanque RG espigado Izquierdo - Largo 00.C.SP.00372	-	-
+Soporte tanque RG espigado Derecho - Largo 00.C.SP.00373	-	-
+Soporte caja de comando direccional 00.C.SP.00156	-	-
+Soporte TrCM Acoplado viga agujereada 00.C.SP.00280 Rev.02	-	-
+SOPORTE KIT ABS-EBS FUSIONADO-00.C.SP.00073	-	-
+Soporte combinado RG y digilio 00.C.SP.00232	-	-
+Angulo sujeción valvula levanta eje 00.C.SP.00212	-	-
+PISO 1/8 RAYADA - 2520X1200-00.C.ES.00091	-	-
+PISO 1/8 RAYADA - 2520X1125-00.C.ES.00131	-	-
+Conjunto soporte de manija 00.C.SP.31000	Base soporte de manija semi 00.C.SP.00211	-
+	Traba soporte manija patas 00.C.SP.00065	-
+	Tapa guia soporte manija patas 00.C.SP.00066	-
+Estribo faldon trasero izq / der 00.C.FA.00114	-	-
+Tapa faldon trasero izq 00.C.FA.00115	
+Frente SIDER 2580 H2650 03.Z.FE.00010	Cumbrera delantera SIDER L2420 00.C.CU.00007	-
+	Parante sider delantero izquierdo +150 03.Z.PR.00011	Parante delantero SIDER +150 L2935 00.C.BA.00360
+		Refuerzo parante delantero SIDER - DERECHA 00.C.RF.00866
+		Soporte baranda SIDER 00.C.SP.00012
+		Refuerzo superior parante sider 00.C.RF.00255 Rev01
+		Caño tensalona delantero +150 00.E.BA.00002
+		Perno superior tapa parante +150 00.P.BA.00001
+		Tensalonas 02.O.OT.00010
+	Parante sider delantero derecho +150 03.Z.PR.00012	Parante delantero SIDER +150 L2935 00.C.BA.00360
+		Refuerzo parante delantero SIDER 00.C.RF.00028
+		Soporte baranda SIDER 00.C.SP.00012
+		Refuerzo superior parante sider 00.C.RF.00255 Rev01
+		Caño tensalona delantero +150 00.E.BA.00002
+		Perno superior tapa parante +150 00.P.BA.00001
+		Tensalonas 02.O.OT.00010
+	Chapa frente lateral SIDER H2650 00.C.PU.00688	-
+	Chapa frente centro SIDER +150 00.C.PU.00687	-
+	Refuerzo frente SIDER - L2785 00.E.PU.00135	-
+	Escuadra del cumbrera SIDER 00.C.RF.00149	-
+	Escuadra parante SIDER 00.C.RF.00138	-
+	Porta luces frontal superior sider 00.C.SP.00248 REV 01	-
+	Tapa portaluces frontal superior sider 00.C.SP.00249	-
+	Tapa portaluces frontal superior sider 00.C.SP.00483	-
+	Saca ramas sider 00.C.SP.00250	-
+	Anillo retencion inferior caño parantes extremos 150 00.C.BA.00398	-
+	Angulo frente sider +150 L2755 00.O.RF.00045	-
+	Caño portaluces parante trasero L2845 00.O.LU.00007	-
+Puerta trasera sider +150 03.Z.PT.00013	Puerta trasera der SIDER +150 03.Z.PU.00009	Perfil interior 1 puerta trasera SIDER L1202 00.C.PU.00840
+		Perfil interior 2 puerta trasera SIDER L1202 00.C.PU.00841
+		Caño 50x50 superior puerta SIDER 00.E.PU.13005
+		Chapa puerta tarsera SIDER +150 00.C.PU.00686
+		Caño 50x50 vertical puerta SIDER L2637 00.E.PU.00109
+		Caño 70x50 vertical puerta SIDER L2637 00.E.PU.00108
+		Refuerzo interior puerta SIDER 00.C.PU.00843
+		Refuerzo bisagra puerta SIDER 00.C.PU.00015
+		Bisagra pala 02.A.PU.00001
+		Barral cierre gatillo
+		Refuerzo interiores bisagra
+		Refuerzo interior manija 150
+		Angulo refuerzo puerta 57 x 40 00.C.RF.00864
+		Placa puerta SIDER refuerzo manija 00.C.PU.00188
+		Tapa caño puerta sider L65 00.C.PU.00743
+		Planchuela lateral cierre puerta sider L2640 00.O.RF.00042
+	Puerta trasera izq SIDER +150 03.Z.PU.00010	Perfil interior 1 puerta trasera SIDER L1202 00.C.PU.00840
+		Perfil interior 2 puerta trasera SIDER L1202 00.C.PU.00841
+		Caño 50x50 superior puerta SIDER 00.E.PU.13005
+		Chapa puerta tarsera SIDER +150 00.C.PU.00686
+		Caño 50x50 vertical puerta SIDER L2637 00.E.PU.00109
+		Caño 70x50 vertical puerta SIDER L2637 00.E.PU.00108
+		Refuerzo interior puerta SIDER 00.C.PU.00843
+		Refuerzo bisagra puerta SIDER 00.C.PU.00015
+		Bisagra pala 02.A.PU.00001
+		Barral cierre gatillo
+		Refuerzo interiores bisagra
+		Refuerzo interior manija 150
+		Angulo refuerzo puerta 57 x 40 00.C.RF.00864
+		Placa puerta SIDER refuerzo manija 00.C.PU.00188
+		Tapa caño puerta sider L65 00.C.PU.00743
+		Planchuela lateral cierre puerta sider L2640 00.O.RF.00042
+	Parante sider trasero izquierdo +150 03.Z.PR.00009	Parante trasero SIDER + 150 L3095 00.C.BA.00359
+		Refuerzo parante trasero der SIDER 00.C.RF.00030
+		Soporte baranda SIDER 00.C.SP.00012
+		Refuerzo superior parante sider 00.C.RF.00255 Rev01
+		Caño tensalona trasero sider +150 00.E.BA.00001
+		Perno superior tapa parante +150 00.P.BA.00001
+		Tensalonas
+		Anillo retencion inferior caño parantes extremos 150 00.C.BA.00398
+	Parante sider trasero derecho +150 03.Z.PR.00010	Parante trasero SIDER + 150 L3095 00.C.BA.00359
+		Refuerzo parante trasero izq SIDER 00.C.RF.00029
+		Soporte baranda SIDER 00.C.SP.00012
+		Refuerzo superior parante sider 00.C.RF.00255 Rev01
+		Caño tensalona trasero sider +150 00.E.BA.00001
+		Perno superior tapa parante +150 00.P.BA.00001
+		Tensalonas
+		Anillo retencion inferior caño parantes extremos 150 00.C.BA.00398
+	Tapa faldon trasero der 00.C.FA.00010	-
+	Tapa faldon trasero izq 00.C.FA.00011	-
+	Cumbrera trasera SIDER L2420 00.C.CU.00010	-
+	Escuadra del cumbrera SIDER 00.C.RF.00149	-
+	Escuadra parante SIDER 00.C.RF.00138	-
+	Escuadra 3/16 - 150x150 00.C.RF.00139	-
+	Caño portaluces parante trasero L2995 00.O.LU.00001	-
+	Soporte inferior traba manija sider L410 00.E.PU.00139	-
+	Tapa soporte traba manija inferior L65 00.C.PU.00826	-
+	Planchuela sider 1/2 x 2 L2661 00.O.RF.00049	-
+	Planchuela superior sider 2" x 1/8" L2600 00.O.RF.00047	-
+Planchuela tapa de puerta sider 1 1/4 x 1/8 L2490 00.O.RF.00039	-	-
+Techo sider 14.4 03.Z.TH.00003	Chapa techo SIDER L1222 00.C.SP.00013	-
+	Cumbrera SIDER L2900 00.C.CU.00051	-
+	Cumbrera SIDER L3000 00.C.CU.00282	-
+	Riel comercial SIDER 02.A.AX.00005	-
+	Caño soporte techo SIDER L2422 00.E.SP.00001	-
+	Escuadra 3/16 - 150x150 00.C.RF.00139	-
+	Chapa techo delantero SIDER L773 00.C.SP.00523	-
+	Chapa techo trasero SIDER L769 00.C.SP.00522	-
+Parante lateral SIDER +150 03.Z.PR.00004	Parante lateral superior SIDER 00.C.BA.00005	-
+	Parante lateral interior SIDER 00.C.BA.00006	-
+	Parante lateral exterior SIDER L2526 00.C.BA.00388	-
+	Soporte baranda SIDER 00.C.SP.00012	-
+	Manija parante lateral SIDER 00.P.OT.00001	-
+	Tapa superior parantes lateraeles sider 00.C.SP.00241	-
+	Pasador carro parante sider L108 02.A.AX.00008	-
+	Arandela plana 1/2" zincada (80 x kg)	-
+	Carro 32mm SIDER 02.A.AX.00006	-
+	Chaveta "R" (Chica)	-
+	Pasador bisagra media parante corredizo sider 02.A.AX.00011	-
+	Arandela plana 5/8" zincada (40 x kilo)	-
+	Caja soporte parante lateral SIDER 00.C.SP.00021	-
+	Pasador parante corredizo sider L230 02.A.AX.00009	-
+	Tope pasador parante corredizo sider 00.C.OT.00004	-
+	Perno parante lateral sider L113 00.P.BA.00002	-
+Caño lateral SIDER L3136 00.E.SP.00025	-	-

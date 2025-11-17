@@ -1,0 +1,137 @@
+Bastidor 14.40 2+1 03.S.BS.00007	Viga izquierda semi 1440 estandar 03.S.VI.00007	Planchuela superior viga izquierda semi 1440 estandar 00.C.VI.00070
+		Tramo 1 viga izquierda semi 1440 estandar 00.C.VI.00067
+		Tramo 2 viga izquierda semi 1440 estandar 00.C.VI.00068
+		Tramo 3 viga izquierda semi 1440 estandar 00.C.VI.00069
+		Planchuela inferior viga izquierda semi 1440 estandar 00.C.VI.00071
+	Viga derecha semi 1440 estandar 03.S.VI.00008	Planchuela superior viga izquierda semi 1440 estandar 00.C.VI.00075
+		Tramo 1 viga izquierda semi 1440 estandar 00.C.VI.00072
+		Tramo 2 viga izquierda semi 1440 estandar 00.C.VI.00073
+		Tramo 3 viga izquierda semi 1440 estandar 00.C.VI.00074
+		Planchuela inferior viga izquierda semi 1440 estandar 00.C.VI.00076
+	Telera L2490 MLC-00.C.TE.00047	
+	Telera lateral L805 Laterales Semi 00.C.TE.00018	
+	Telera partida central alma viga L865 S1000 00.C.TE.00044	
+	Telera central L865 Semi 00.C.TE.00017	
+	Faldon delantero L2500 H170 00.C.FA.00035	
+	FALDON LATERAL L3600 E3.5-00.C.FA.00063	
+	Faldon trasero luces nuevas semi S1000 03.S.AX.00033	Faldon trasero luces nuevas H180 L2580 S1000 00.C.FA.00197
+		Porta patente semi - acoplado 2024 00.C.SP.00256
+		Soporte Taco de Goma 00.C.SP.00228
+		
+	Estribo faldon trasero izq / der 00.C.FA.00114	
+	Tapa faldon trasero izq 00.C.FA.00115	
+	Travesaño S1000 00.C.TR.00005	
+	Escuadra de travesaño Izq H445 00.C.TR.00052	
+	Escuadra de travesaño Der H445 00.C.TR.00051	
+	Horquilla amortiguador direccional 00.C.TR.00100	
+	Soporte estabilizador direccional 00.C.TR.00026	
+	Tapa soporte estabilizador direccional 00.C.TR.00027	
+	Escuadra direccional H445 00.C.TR.00103	
+	Travesaño direccional S1000 00.C.TR.00047	
+	Travesaño manotas S1000 - ABS WABCO 00.C.TR.00146	
+	Travesaño manotas S1000 espigado 00.C.TR.00105	
+	Refuerzo de piso semi L3000 H30 00.C.RF.00090	
+	Planchuela 3/4 direccional S1000 00.C.TR.00048	
+	Refuerzo Piso Semi L2300 H30 00.C.RF.00250	
+	Enganche S1000 armado 00.C.SP.13000	Enganche S1000 00.C.SP.13001
+		Placa refuerzo de enganche 00.C.SP.13002
+	Soporte patas de apoyo semi NG L444 00.C.SP.00229	
+Escuadra exterior H465 00.C.RF.00035	-	
+Paragolpe 2024  00.C.PA.70000	Tapa bajada paragolpe 2018 00.C.PA.40002	
+	Bajada paragolpe ensayo 2022 00.C.PA.70003	
+	Bajada paragolpe ensayo 2022 00.C.PA.70002	
+	Tapa bajada paragolpe 2024 00.C.PA.70004	
+	Bajada paragolpe 2018 Rev04 00.C.PA.70001	
+	Refuerzo trasero paragolpe 2024 00.C.PA.70008	
+	Pañuelo refuerzo paragolpe 00.C.PA.70007	
+	Tubo paragolpe batea 2023 00.C.PA.60003	
+	Angulo tubo paragolpe batea 00.C.PA.60001	
+	Tapa paragolpe 2023 00.C.PA.60009	
+	Soporte de angulo 00.C.PA.60002	
+	Perno traba resorte 02.T.PA.10008	
+	Arandelas para buje 00.C.PA.40016	
+	Perno 7/8" paragolpe 2023 00.C.PA.70005	
+	Chaveta tipo "R" 00.C.PA.60011	
+	BULON 7/8 X 187 MM PARAGOLPES CON LOGO	-
+	Tuerca 7/8"	
+	Resorte de paragolpe	
+Porta auxilio doble semi 00.C.SP.50000	Omega porta auxilio doble 00.C.SP.50001	-
+	Soporte porta auxilio doble 1 00.C.SP.50002	-
+	Bajada porta auxilio doble 1 00.C.SP.50004	-
+	Bajada porta auxilio doble 1 00.C.SP.50005	-
+	Travesaño bajada porta auxilio doble 00.C.SP.50006	-
+	Escuadra refuerzo porta auxilio doble 00.C.SP.50007	-
+	Placa 3/16 - 100x100 00.C.SP.50008	-
+	Refuerzo lanza y portaauxilio 00.C.RF.00044	-
+	Tensor porta auxilio doble 00.C.SP.50009	-
+		Tuerca autofrenante SAE 5/8"
+	Travesaño medio porta auxilio doble 00.C.SP.50012	-
+	Soporte Porta Auxilio y Rosca 00.O.SP.01000	PLACA VARILLA SUJEC AUXILIO 00.C.SP.50015
+		Varilla roscada 3/4" porta-auxilio 00.O.SP.00001
+		Tuerca c/manija rosca porta auxilio 00.O.SP.02000
+		MANIJA p TUERCA Y VARILLA SUJ RUEDA AUXILIO 00.C.SP.50017
+		U traba porta auxilio 00.C.SP.50016
+	Bulon 1/2" 1 1/2" (COD 110)	-
+	Tuerca autofrenante 1/2" ROSCA 12	-
+	Bulon USS 5/8 x 1 1/2 G.5 dorado (COD 1131)	-
+Conjunto chapon S1000 - P900-1200 00.C.CH.12000	Chapon S900 - P850 - 1150 00.C.CH.00028	
+	PLATO PERNO DE REY JOST-02.A.CH.00001	
+	Refuerzo transversal de perno S1000 H118 00.C.CH.00009	
+	Refuerzo longitudinal 2 pernos L625 H104 00.C.CH.00010	
+	PERNO DE REY 2" JOST-02.A.CH.00002	
+Cajon luparini con soportes rectos 03.S.CJ.00008	Cajon de herramientas luparini 1000 (8783)	-
+	Soporte cajon der herramienta luparini 00.C.SP.00391	-
+	Soporte cajon izq herramienta luparini 00.C.SP.00255	-
+Guardabarros direccional 1700 03.S.GB.00003	Soporte guardabarros 00.C.SP.00044	
+	Placa soporte guardabarro abulonado 00.C.SP.00180	
+	Soporte L guardabarros 790 00.C.SP.00166	
+Guardabarros 2 ejes D2600 03.S.GB.00004	Soporte guardabarros 00.C.SP.00044	
+	Placa soporte guardabarro abulonado 00.C.SP.00180	
+	Soporte L guardabarros 790 00.C.SP.00166	
+Conjunto porta arcos 03.S.AX.00015	Conjunto porta arco semi 00.C.SP.16000	Soporte L de porta arco 00.C.SP.00028
+		Soporte de arco semirremolque 00.C.SP.00264
+		Placa inferior soporte arco 00.C.SP.00094
+	Soporte nuevo portarco 00.C.SP.00231	-
+	Soporte de arco tipo agarre suo 00.C.SP.00230	-
+	Nuevo porta arco semis 00.C.SP.00181 Rev.04	-
+	Traba arcos - porta arcos NG 00.C.SP.00182 (Rev03)	-
+	Bulon 5/16 x 1 (COD 38)	-
+	Arandela plana 5/16" zincada (100 x kilo)	-
+	Arandela Grower 5/16 zincada	-
+	Tuerca 5/16"	-
+	Tuerca mariposa 5/16	-
+Soporte TrCM acoplado viga agujereada 00.C.SP.00280	-	-
+Telera fijacion bajada defensa lateral SP 00.C.TE.00045	-	-
+Tapa de viga H208 00.C.VI.00003	-	-
+Soporte tanque aire RG - batea jumbera 00.C.SP.00237	-	-
+Soporte tanque RG espigado 00.C.SP.00240	-	-
+Soporte tanque RG espigado Derecho 00.C.SP.00361	-	-
+Soporte kit ABS-EBS Fusionado 00.C.SP.00073	-	-
+Soporte caja de comandos direccional 00.C.SP.00156	-	-
+PISO 1/8 RAYADA - 2440X1200-00.C.ES.00021	-	-
+Piso 1/8 - 2440x1140 00.C.ES.00025	-	-
+Ensamble riendas 03.S.AX.00009	Oreja de sujeccion patas 00.C.SP.00154	-
+	Riendas patas de apoyo L470 00.C.RF.00190	-
+	Riendas patas de apoyo L580 00.C.RF.00189	-
+	Soporte central riendas de patas 00.C.SP.00153	-
+Conjunto tanque de agua 03.S.AX.00004	Soporte tanque de agua 00.E.SP.00006	-
+	Placa desmontable apoyo proteccion lateral 00.C.PL.00013	-
+Soporte freno RG-DIGILIO 00.C.SP.00232	-	-
+Angulo sujecion valvula levanta eje 00.C.SP.00212	-	-
+Bajada armada PL 03.S.PL.00023	Anclaje fijo proteccion lateral semi 00.C.PL.00003	-
+	 Anclaje articulado proteccion lateral 00.C.PL.00002	-
+	Perno traba bajada defensa lateral	-
+	Cadena perno traba bajada defensa lateral	-
+	Arandela plana 1/2" zincada	-
+Proteccion lateral chapa L810 03.S.PL.00008	Larguero proteccion lateral L635 00.C.PL.00635	-
+Proteccion lateral chapa L1975 03.S.PL.00006	Larguero proteccion lateral L1800 00.C.SPL.01800	-
+Proteccion lateral chapa L2075 03.S.PL.00005	Larguero proteccion lateral L1900 00.C.PL.01900	-
+Conjunto soporte de manija 00.C.SP.31000	Base soporte de manija semi 00.C.SP.00211	-
+	Traba soporte manija patas 00.C.SP.00065	-
+	Tapa guia soporte manija patas 00.C.SP.00066	-
+PINOS PORTACONTENEDORES (12)	Caja pino semi 02.A.SP.00001 DERECHA	-
+	Caja pino semi 02.A.SP.00001  IZQUIERDA	-
+	Refuerzo pino L573 00.C.RF.00573	-
+	Refuerzo pino L605 00.C.RF.00038	-
+	Refuerzo de pino L655 00.C.RF.00218	-
+	Refuerzo de pino L690 00.C.RF.00695	-
